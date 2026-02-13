@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Checker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Password Strength Analyzer</h2>
+        <form method="POST">
+            <input type="password" name="password" placeholder="Enter password" required>
+            <button type="submit">Check</button>
+        </form>
+
+        {% if result %}
+            <h3>Strength: {{ result }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
